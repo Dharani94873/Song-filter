@@ -1,0 +1,6 @@
+{
+  "name": "SongVault AI",
+  "description": "An intelligent offline music vault and organizer with smart duplicate detection, playlist comparison, missing songs list, metadata editor, and a conversational AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
